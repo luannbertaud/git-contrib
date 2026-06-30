@@ -1,0 +1,12 @@
+# Compiled binary (built by `go build`)
+/git-contrib
+/dist/
+
+# Test / build artifacts
+*.test
+*.out
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
